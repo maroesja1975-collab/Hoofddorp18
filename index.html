@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Extern lettertype -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+<style>
+/* Basis: mobile first */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+}
+
+/* Header */
+.header {
+  position: relative;
+  background-image: url("skylinehoofddorp.jpg"); /* zorg dat dit bestand bestaat */
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Overlay zodat tekst zichtbaar blijft */
+.header::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 100, 150, 0.4); /* blauw-groene overlay */
+  z-index: 0;
+}
+.header h1 {
+  position: relative;
+  z-index: 1;
+  font-size: 2.5em;
+  margin: 0;
+}
+
+/* Kolommen */
+[class*="col-"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+}
+
+/* Menu (linkerkolom) */
+.menu ul {
+  list-style-type: none;
+  padding: 0;
+}
+.menu li {
+  padding: 8px;
+  margin-bottom: 7px;
+  background-color: #28A745; /* groen grasland */
+  color: white;
+}
+.menu li:hover {
+  background-color: #1e7b33;
+}
+
+/* Rechterkolom */
+.right {
+  background-color: #cce7f0; /* lichtblauw water */
+  padding: 15px;
+}
+
+/* Artikelen in rechterkolom */
+.article {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.article img {
+  max-width: 120px;
+  margin-left: 15px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  clear: both;
+  padding: 15px;
+  text-align: center;
+  background-color: #28A745; /* groen grasland */
+  color: white;
+  font-weight: bold;
+}
+
+/* Mediaquery: grotere schermen */
+@media only screen and (min-width: 768px) {
+  [class*="col-"] {
+    float: left;
+    padding: 15px;
+  }
+  .col-2 { width: 16.66%; }
+  .col-9 { width: 75%; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<div class="header">
+  <h1>Hoofddorp</h1>
+</div>
+
+<!-- Centraal gedeelte -->
+<div class="row">
+
+  <!-- Linkerkolom: feitjes -->
+  <div class="col-2 menu">
+    <ul>
+      <li>To do nr. 1 Hoofddorp</li>
+      <li>To do nr. 2 Hoofddorp</li>
+      <li>To do nr. 3 Hoofddorp</li>
+      <li>To do nr. 4 Hoofddorp</li>
+      <li>To do nr. 5 Hoofddorp</li>
+    </ul>
+  </div>
+
+  <!-- Rechterkolom: artikelen -->
+  <div class="col-9 right">
+    
+    <div class="article">
+      <div>
+        <h2>Over Hoofddorp</h2>
+        <p>Hoofddorp is het grootste dorp binnen gemeente Haarlemmermeer. Haarlemmermeer bestaat uit verschillende kernen, zoals kleine plaatsjes Abbenes, Beinsdorp en Lisserbroek en wat grotere dorpen als Halfweg, Nieuw-Vennep en Zwanenburg.  Abbenes. De meeste mensen kennen vooral Schiphol dat ook bij Haarlemmermeer hoort en een enorm dorp op zichzelf is met veel bedrijven, kantoren en uiteraard de luchthaven zelf.</p>
+      </div>
+      <img src="hoofddorp.jpg" alt="beeld hoofddorp polderplein">
+    </div>
+
+    <div class="article">
+      <div>
+        <h2>Te doen in Hoofddorp en omgeving</h2>
+        <p>Hoofddorp heeft een groot deels overdekt winkelcentrum waar naar hartelust gewinkeld kan worden. Ook op cultureel gebied is er genoeg te ontdekken: theater, bioscoop en een poppodium. Er op uit in de natuur? Haarlemmermeerse bos, Toolenburgse plas of Park 21e eeuw zijn opties. Iets eten of drinken kan bij een van de vele restaurants. En met de trein of bus ben je zo op het bruisende schiphol, het gezellige Nieuw-Vennep of een van de andere keren.</p>
+      </div>
+      <img src="hoofddorpcentrum.jpg" alt="bruisend winkelcentrum">
+    </div>
+
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  <h4>Mijn website</h4>
+</footer>
+
+</body>
+</html>
